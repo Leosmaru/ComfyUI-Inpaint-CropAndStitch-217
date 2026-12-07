@@ -1,0 +1,8 @@
+[project]
+name = "comfyui-inpaint-cropandstitch-217"
+description = "Legacy InpaintCrop / InpaintStitch nodes from ComfyUI-Inpaint-CropAndStitch 2.1.7, to run next to 3.x."
+version = "2.1.7"
+license = { file = "LICENSE" }
+
+[project.urls]
+Upstream = "https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch"
